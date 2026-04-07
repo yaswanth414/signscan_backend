@@ -1,0 +1,135 @@
+id,violation_name,description,fine_amount_inr,additional_penalty,legal_reference
+1,Riding without helmet,Riding without helmet - traffic rule violation.,1500,Vehicle seizure,Section 184
+2,Driving without seatbelt,Driving without seatbelt - traffic rule violation.,5000,Up to 6 months jail,Section 190
+3,Using mobile while driving,Using mobile while driving - traffic rule violation.,10000,Up to 6 months jail,Section 199
+4,Overspeeding,Overspeeding - traffic rule violation.,500,Up to 6 months jail,Section 184
+5,Dangerous driving,Dangerous driving - traffic rule violation.,500,Vehicle seizure,Section 199
+6,Drunk driving,Drunk driving - traffic rule violation.,1000,None,Section 184
+7,No driving license,No driving license - traffic rule violation.,500,None,Section 119
+8,Expired driving license,Expired driving license - traffic rule violation.,500,Up to 2 years jail,Section 138
+9,No vehicle insurance,No vehicle insurance - traffic rule violation.,5000,Up to 2 years jail,Section 138
+10,Expired insurance,Expired insurance - traffic rule violation.,10000,Vehicle seizure,Section 177
+11,No Registration Certificate,No Registration Certificate - traffic rule violation.,5000,Vehicle seizure,Section 185
+12,Fake number plate,Fake number plate - traffic rule violation.,25000,Vehicle seizure,Section 130
+13,No number plate,No number plate - traffic rule violation.,1000,None,Section 190
+14,Tampered number plate,Tampered number plate - traffic rule violation.,1500,Licence suspension,Section 122
+15,Parking in no-parking zone,Parking in no-parking zone - traffic rule violation.,10000,Up to 2 years jail,Section 130
+16,Parking on footpath,Parking on footpath - traffic rule violation.,2000,None,Section 130
+17,Illegal U-turn,Illegal U-turn - traffic rule violation.,1000,Up to 6 months jail,Section 190
+18,Jumping traffic signal,Jumping traffic signal - traffic rule violation.,1000,Up to 2 years jail,Section 184
+19,Wrong-side driving,Wrong-side driving - traffic rule violation.,10000,Up to 6 months jail,Section 199
+20,Driving in no-entry zone,Driving in no-entry zone - traffic rule violation.,500,Vehicle seizure,Section 177
+21,Blocking intersection,Blocking intersection - traffic rule violation.,5000,Vehicle seizure,Section 184
+22,Stopping on zebra crossing,Stopping on zebra crossing - traffic rule violation.,10000,None,Section 130
+23,Overloading passengers,Overloading passengers - traffic rule violation.,5000,Up to 6 months jail,Section 119
+24,Overloading goods,Overloading goods - traffic rule violation.,500,None,Section 190
+25,Driving without pollution certificate,Driving without pollution certificate - traffic rule violation.,5000,Up to 2 years jail,Section 122
+26,Expired PUC,Expired PUC - traffic rule violation.,10000,Up to 6 months jail,Section 199
+27,Driving without fitness certificate,Driving without fitness certificate - traffic rule violation.,1500,Up to 2 years jail,Section 190
+28,Vehicle modified illegally,Vehicle modified illegally - traffic rule violation.,5000,Up to 6 months jail,Section 130
+29,Loud exhaust noise,Loud exhaust noise - traffic rule violation.,2000,Vehicle seizure,Section 183
+30,Illegal horn,Illegal horn - traffic rule violation.,500,Vehicle seizure,Section 119
+31,Driving with defective brakes,Driving with defective brakes - traffic rule violation.,2000,Vehicle seizure,Section 138
+32,Driving with defective lights,Driving with defective lights - traffic rule violation.,10000,Vehicle seizure,Section 119
+33,High-beam misuse,High-beam misuse - traffic rule violation.,25000,None,Section 185
+34,Driving without headlights at night,Driving without headlights at night - traffic rule violation.,25000,None,Section 130
+35,Tinted windows illegal,Tinted windows illegal - traffic rule violation.,1000,Up to 2 years jail,Section 190
+36,Not giving way to emergency vehicle,Not giving way to emergency vehicle - traffic rule violation.,10000,Up to 6 months jail,Section 199
+37,Hit and run (minor),Hit and run (minor) - traffic rule violation.,1000,None,Section 184
+38,Driving on footpath,Driving on footpath - traffic rule violation.,5000,None,Section 122
+39,Wrong lane discipline,Wrong lane discipline - traffic rule violation.,10000,Up to 6 months jail,Section 130
+40,Tailgating,Tailgating - traffic rule violation.,1000,None,Section 190
+41,Road rage behaviour,Road rage behaviour - traffic rule violation.,500,Licence suspension,Section 183
+42,Driving too slow causing obstruction,Driving too slow causing obstruction - traffic rule violation.,5000,Up to 2 years jail,Section 130
+43,Illegal racing,Illegal racing - traffic rule violation.,10000,Licence suspension,Section 185
+44,Driving under 18 (minor),Driving under 18 (minor) - traffic rule violation.,10000,Vehicle seizure,Section 183
+45,Transport vehicle without permit,Transport vehicle without permit - traffic rule violation.,1500,Vehicle seizure,Section 199
+46,Misuse of private vehicle for commercial work,Misuse of private vehicle for commercial work - traffic rule violation.,10000,None,Section 190
+47,Overcharging passengers,Overcharging passengers - traffic rule violation.,10000,Up to 6 months jail,Section 183
+48,Refusing ride (taxi/auto),Refusing ride (taxi/auto) - traffic rule violation.,1500,Up to 2 years jail,Section 138
+49,Not using indicator,Not using indicator - traffic rule violation.,5000,Licence suspension,Section 190
+50,Sudden lane change,Sudden lane change - traffic rule violation.,5000,Up to 2 years jail,Section 184
+51,Not maintaining lane,Not maintaining lane - traffic rule violation.,2000,Vehicle seizure,Section 199
+52,Driving vehicle with leaking fluids,Driving vehicle with leaking fluids - traffic rule violation.,5000,Licence suspension,Section 199
+53,Driving with worn-out tyres,Driving with worn-out tyres - traffic rule violation.,5000,Up to 6 months jail,Section 138
+54,Helmet strap not tied,Helmet strap not tied - traffic rule violation.,1000,Vehicle seizure,Section 199
+55,Triple riding on two-wheeler,Triple riding on two-wheeler - traffic rule violation.,10000,Vehicle seizure,Section 183
+56,Driving with open doors,Driving with open doors - traffic rule violation.,5000,Up to 2 years jail,Section 130
+57,Failing to stop for police check,Failing to stop for police check - traffic rule violation.,500,Licence suspension,Section 185
+58,Disobeying traffic police,Disobeying traffic police - traffic rule violation.,500,Up to 2 years jail,Section 138
+59,Unattended vehicle causing obstruction,Unattended vehicle causing obstruction - traffic rule violation.,5000,Up to 2 years jail,Section 138
+60,Driving without rearview mirrors,Driving without rearview mirrors - traffic rule violation.,1000,None,Section 199
+61,Driving without side mirrors,Driving without side mirrors - traffic rule violation.,25000,Up to 6 months jail,Section 199
+62,Improper reverse driving,Improper reverse driving - traffic rule violation.,10000,Up to 6 months jail,Section 183
+63,Reversing in main road,Reversing in main road - traffic rule violation.,25000,Up to 6 months jail,Section 130
+64,Driving with damaged windshield,Driving with damaged windshield - traffic rule violation.,10000,Up to 2 years jail,Section 177
+65,Carrying flammable goods illegally,Carrying flammable goods illegally - traffic rule violation.,25000,None,Section 122
+66,No fire extinguisher (commercial vehicle),No fire extinguisher (commercial vehicle) - traffic rule violation.,25000,Up to 6 months jail,Section 199
+67,School van safety violation,School van safety violation - traffic rule violation.,5000,Licence suspension,Section 190
+68,Using private vehicle as school van,Using private vehicle as school van - traffic rule violation.,1000,None,Section 177
+69,Driving hazardous material without permission,Driving hazardous material without permission - traffic rule violation.,1000,Up to 6 months jail,Section 119
+70,Driving on wrong flyover ramp,Driving on wrong flyover ramp - traffic rule violation.,1000,None,Section 199
+71,Crossing railway gate illegally,Crossing railway gate illegally - traffic rule violation.,5000,None,Section 122
+72,Not stopping at railway crossing,Not stopping at railway crossing - traffic rule violation.,500,Up to 6 months jail,Section 184
+73,Driving over footpath bridge area,Driving over footpath bridge area - traffic rule violation.,2000,Vehicle seizure,Section 184
+74,Waterlogging splash driving,Waterlogging splash driving - traffic rule violation.,2000,Licence suspension,Section 119
+75,Driving during ban (pollution/bandh),Driving during ban (pollution/bandh) - traffic rule violation.,1500,Up to 2 years jail,Section 190
+76,Illegal SUV bull bars,Illegal SUV bull bars - traffic rule violation.,1000,Vehicle seizure,Section 119
+77,Driving with defective wiper,Driving with defective wiper - traffic rule violation.,2000,Vehicle seizure,Section 177
+78,Driving during heavy rain without lights,Driving during heavy rain without lights - traffic rule violation.,1500,Vehicle seizure,Section 138
+79,No reflective tape (truck),No reflective tape (truck) - traffic rule violation.,1500,None,Section 183
+80,Overloaded truck axle,Overloaded truck axle - traffic rule violation.,1000,None,Section 185
+81,Overloaded auto-rickshaw,Overloaded auto-rickshaw - traffic rule violation.,10000,Up to 6 months jail,Section 184
+82,Not wearing seatbelt in rear seat,Not wearing seatbelt in rear seat - traffic rule violation.,10000,Up to 6 months jail,Section 177
+83,Child not in safety seat,Child not in safety seat - traffic rule violation.,1500,Up to 2 years jail,Section 184
+84,Blocking ambulance route,Blocking ambulance route - traffic rule violation.,5000,Up to 6 months jail,Section 185
+85,Illegal overtaking,Illegal overtaking - traffic rule violation.,5000,None,Section 190
+86,Overtaking from left side,Overtaking from left side - traffic rule violation.,500,Up to 2 years jail,Section 130
+87,Not maintaining safe distance,Not maintaining safe distance - traffic rule violation.,500,None,Section 183
+88,Driving in bus lane,Driving in bus lane - traffic rule violation.,10000,None,Section 122
+89,Driving in cycle lane,Driving in cycle lane - traffic rule violation.,500,Up to 6 months jail,Section 122
+90,Riding bicycle on highway,Riding bicycle on highway - traffic rule violation.,1000,None,Section 130
+91,Driving without proper documents,Driving without proper documents - traffic rule violation.,1000,Up to 6 months jail,Section 122
+92,False emergency light use,False emergency light use - traffic rule violation.,25000,None,Section 184
+93,Fake police siren use,Fake police siren use - traffic rule violation.,10000,Up to 6 months jail,Section 199
+94,Using high-volume music while driving,Using high-volume music while driving - traffic rule violation.,25000,Up to 2 years jail,Section 122
+95,Throwing garbage from vehicle,Throwing garbage from vehicle - traffic rule violation.,1000,Up to 6 months jail,Section 199
+96,Spitting from vehicle,Spitting from vehicle - traffic rule violation.,1500,Licence suspension,Section 138
+97,Smoking while driving,Smoking while driving - traffic rule violation.,1000,Vehicle seizure,Section 199
+98,Eating while driving,Eating while driving - traffic rule violation.,1000,Vehicle seizure,Section 138
+99,Driving tired/exhausted,Driving tired/exhausted - traffic rule violation.,1500,None,Section 185
+100,Letting unlicensed person drive,Letting unlicensed person drive - traffic rule violation.,5000,Vehicle seizure,Section 183
+101,Driving with animal on lap,Driving with animal on lap - traffic rule violation.,25000,Up to 2 years jail,Section 130
+102,Improper towing,Improper towing - traffic rule violation.,5000,Licence suspension,Section 119
+103,Unsecured load on vehicle,Unsecured load on vehicle - traffic rule violation.,2000,Vehicle seizure,Section 184
+104,Driving with open boot,Driving with open boot - traffic rule violation.,5000,Up to 6 months jail,Section 183
+105,Using mobile for navigation without holder,Using mobile for navigation without holder - traffic rule violation.,10000,Up to 2 years jail,Section 138
+106,Illegal stopping on highway,Illegal stopping on highway - traffic rule violation.,5000,Licence suspension,Section 185
+107,Stopping on flyover,Stopping on flyover - traffic rule violation.,10000,Up to 2 years jail,Section 177
+108,Driving without valid permit,Driving without valid permit - traffic rule violation.,5000,Vehicle seizure,Section 184
+109,Refusing breath analyser test,Refusing breath analyser test - traffic rule violation.,25000,Licence suspension,Section 199
+110,Not reporting accident,Not reporting accident - traffic rule violation.,1500,None,Section 122
+111,Driving during suspension period,Driving during suspension period - traffic rule violation.,10000,Licence suspension,Section 130
+112,Driving expired vehicle permit,Driving expired vehicle permit - traffic rule violation.,25000,Up to 6 months jail,Section 184
+113,Leaving accident spot,Leaving accident spot - traffic rule violation.,2000,Vehicle seizure,Section 138
+114,Driving after consuming drugs,Driving after consuming drugs - traffic rule violation.,10000,Licence suspension,Section 190
+115,Driving with cracked tyre rim,Driving with cracked tyre rim - traffic rule violation.,10000,None,Section 184
+116,Driving with missing bolts,Driving with missing bolts - traffic rule violation.,1000,Up to 6 months jail,Section 119
+117,Driving in restricted defence area,Driving in restricted defence area - traffic rule violation.,1000,None,Section 130
+118,Using fog lights improperly,Using fog lights improperly - traffic rule violation.,25000,Up to 6 months jail,Section 190
+119,Driving with dazzling LED bars,Driving with dazzling LED bars - traffic rule violation.,1500,Licence suspension,Section 199
+120,Illegal sunfilm usage,Illegal sunfilm usage - traffic rule violation.,1500,Vehicle seizure,Section 185
+121,Misuse of handicapped parking,Misuse of handicapped parking - traffic rule violation.,2000,Up to 2 years jail,Section 122
+122,Blocking residential gate,Blocking residential gate - traffic rule violation.,2000,Vehicle seizure,Section 190
+123,Driving vehicle with wrong fuel,Driving vehicle with wrong fuel - traffic rule violation.,10000,Licence suspension,Section 184
+124,Failing to yield at roundabout,Failing to yield at roundabout - traffic rule violation.,25000,None,Section 184
+125,Excessive idling causing pollution,Excessive idling causing pollution - traffic rule violation.,5000,Up to 2 years jail,Section 184
+126,Driving without mask during pandemic mandate,Driving without mask during pandemic mandate - traffic rule violation.,500,Up to 2 years jail,Section 185
+127,Improper use of hazard lights,Improper use of hazard lights - traffic rule violation.,1500,Up to 6 months jail,Section 130
+128,Not giving way to pedestrians,Not giving way to pedestrians - traffic rule violation.,10000,Up to 6 months jail,Section 177
+129,Overtaking stopped school bus,Overtaking stopped school bus - traffic rule violation.,1500,Up to 6 months jail,Section 185
+130,Not slowing near school zone,Not slowing near school zone - traffic rule violation.,5000,Vehicle seizure,Section 183
+131,Driving with unsecured pet,Driving with unsecured pet - traffic rule violation.,2000,Licence suspension,Section 184
+132,Using wrong fuel type,Using wrong fuel type - traffic rule violation.,500,Vehicle seizure,Section 177
+133,Tampering speed governor,Tampering speed governor - traffic rule violation.,1500,Vehicle seizure,Section 177
+134,Bypassing toll illegally,Bypassing toll illegally - traffic rule violation.,2000,Licence suspension,Section 184
